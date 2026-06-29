@@ -1,0 +1,19 @@
+{
+  "auto_mapping": null,
+  "base_model_name_or_path": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "encoder_dropout": 0.0,
+  "encoder_hidden_size": 128,
+  "encoder_num_layers": 2,
+  "encoder_reparameterization_type": "MLP",
+  "inference_mode": true,
+  "modules_to_save": null,
+  "num_attention_heads": 32,
+  "num_layers": 22,
+  "num_transformer_submodules": 1,
+  "num_virtual_tokens": 30,
+  "peft_type": "P_TUNING",
+  "peft_version": "0.17.2.dev0@2813b9c4bfd240408de398028da722ed52528cdb",
+  "revision": null,
+  "task_type": "CAUSAL_LM",
+  "token_dim": 2048
+}
